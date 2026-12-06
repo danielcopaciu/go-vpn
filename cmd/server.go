@@ -6,6 +6,7 @@ import (
 	"github.com/urfave/cli/v3"
 )
 
+// ServerCommand represents the command to start the VPN server
 var ServerCommand = &cli.Command{
 	Name:   "server",
 	Usage:  "Start the VPN server",
