@@ -20,9 +20,7 @@ func main() {
 	}
 
 	if err := app.Run(context.Background(), os.Args); err != nil {
-		slog.Error("error while running app","error", err.Error())
+		slog.Error("error while running app", "error", err.Error())
 		os.Exit(2)
 	}
 }
-
-

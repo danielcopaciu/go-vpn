@@ -7,9 +7,9 @@ import (
 )
 
 var ServerCommand = &cli.Command{
-	Name:  "server",
-	Usage: "Start the VPN server",
-	Flags: []cli.Flag{},
+	Name:   "server",
+	Usage:  "Start the VPN server",
+	Flags:  []cli.Flag{},
 	Action: runServer(),
 }
 

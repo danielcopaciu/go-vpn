@@ -8,9 +8,9 @@ import (
 
 // ClientCommand represents the command to start the VPN client
 var ClientCommand = &cli.Command{
-	Name: "client",
-	Usage: "Start the VPN client",
-	Flags: []cli.Flag{},
+	Name:   "client",
+	Usage:  "Start the VPN client",
+	Flags:  []cli.Flag{},
 	Action: runClient(),
 }
 
@@ -20,6 +20,3 @@ func runClient() func(ctx context.Context, cmd *cli.Command) error {
 		return nil
 	}
 }
-
-
-
